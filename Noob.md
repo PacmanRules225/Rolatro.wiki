@@ -6,7 +6,13 @@
 | _Cost_  | $4  |
 | _Ability_  | +Mult  |
 
-**Noob** is a Common Joker
+**Noob** is a Common Joker.
 
 ## Mechanic
-When a hand is played, Noob scores +3 Mult. He will score an additional +3 Mult if Forsaken has been used this run.
+When a hand is played, Noob scores +3 Mult. He will score an additional +3 Mult if [Forsaken](https://github.com/PacmanRules225/Rolatro/wiki/Forsaken) has been used this run.
+
+## Strategy
+Noob is best used in the early game due to his low Mult.
+
+## Trivia
+* When Noob is triggered, he makes the OOF sound.
